@@ -328,7 +328,22 @@ conda activate predictstream
 conda install -c conda-forge openjdk=17 -y
 pip install -r requirements.txt
 ```
+### Environment Variables
 
+Create the local environment configuration before starting the infrastructure:
+
+```bash
+cp .env.example .env
+```
+
+Edit the `.env` file and configure the following variables:
+
+```env
+POSTGRES_PASSWORD=your_database_password
+GRAFANA_PASSWORD=your_grafana_password
+```
+
+The `.env` file is excluded from version control. These credentials are intended for local development only.
 ## Running the Project
 
 ### 1. Start Infrastructure
