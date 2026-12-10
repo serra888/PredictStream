@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1796847469638,"sparkVersion":"4.0.4","uid":"StringIndexer_fea3458024a1","paramMap":{"handleInvalid":"keep","outputCol":"type_index","inputCol":"type"},"defaultParamMap":{"stringOrderType":"frequencyDesc","handleInvalid":"error","outputCol":"StringIndexer_fea3458024a1__output"}}

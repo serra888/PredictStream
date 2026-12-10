@@ -1,0 +1,5 @@
+{
+    "model": "random_forest",
+    "warning_threshold": 0.3,
+    "critical_threshold": 0.6
+}
